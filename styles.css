@@ -1,1 +1,275 @@
 
+/* ==============================
+   PACÍFICO DIGITAL - PORTAL LEGAL
+   ============================== */
+
+:root {
+    --background: #05070C;
+    --surface: #10151F;
+    --blue: #007BFF;
+    --blue-hover: #3395FF;
+    --white: #FFFFFF;
+    --text-secondary: #AAB4C3;
+    --border: #242D3B;
+}
+
+/* Configuración general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--background);
+    color: var(--white);
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: var(--blue-hover);
+    text-decoration: none;
+}
+
+/* Encabezado */
+
+header {
+    text-align: center;
+    padding: 55px 20px 40px;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    width: 110px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+header h1 span {
+    color: var(--blue);
+}
+
+header p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Contenedor principal */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    flex: 1;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text-secondary);
+}
+
+/* Tarjetas de documentos */
+
+.documents {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.document-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--blue);
+    border-radius: 12px;
+    padding: 30px;
+    color: var(--white);
+    transition: 0.25s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.12);
+}
+
+.document-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.document-card p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.document-card span {
+    color: var(--blue-hover);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Documentos legales */
+
+.legal-content {
+    max-width: 900px;
+    margin: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.legal-content h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.legal-content h2 {
+    color: var(--blue-hover);
+    font-size: 21px;
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.legal-content p {
+    margin-bottom: 15px;
+    color: var(--text-secondary);
+}
+
+.legal-content ul,
+.legal-content ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+}
+
+.legal-content li {
+    margin-bottom: 8px;
+}
+
+.updated {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* Botón de regreso */
+
+.back-button {
+    display: inline-block;
+    background: var(--blue);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    transition: 0.2s ease;
+}
+
+.back-button:hover {
+    background: #005CE6;
+}
+
+/* Contacto */
+
+.contact {
+    text-align: center;
+    margin-top: 55px;
+    padding: 30px 20px;
+    border-top: 1px solid var(--border);
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: var(--text-secondary);
+    margin: 10px 0;
+}
+
+.contact a {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Pie de página */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+/* Accesibilidad */
+
+a:focus-visible {
+    outline: 2px solid var(--blue-hover);
+    outline-offset: 5px;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 850px) {
+    .documents {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .documents {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .logo {
+        width: 85px;
+    }
+
+    .container {
+        margin: 30px auto;
+    }
+
+    .legal-content {
+        padding: 22px;
+    }
+
+    .legal-content h1 {
+        font-size: 24px;
+    }
+
+    .document-card {
+        padding: 25px;
+    }
+}
